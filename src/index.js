@@ -4,6 +4,7 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 import Member from './Member';
+import Language from './Languages/Language';
 
 
 const communityboard = (<>
@@ -19,6 +20,19 @@ root.render(
     <App />
     <App />
     <Member/>
+    <table>
+        <thead>
+            <tr>
+            <th scope="col">Language</th>
+            <th scope="col">Niveau</th>
+            </tr>
+        </thead>
+        <tbody>
+        <Language nom='Python' niveau='facile'/>
+        </tbody>
+    
+    </table>
+    
   </React.StrictMode>
 );
 // If you want to start measuring performance in your app, pass a function
