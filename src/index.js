@@ -4,8 +4,6 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 import Member from './Member';
-import Language from './Languages/Language';
-
 
 const communityboard = (<>
     <p className='titre'>Bienvenue dans Python Community, nous somme le {(new Date()).toISOString()} </p> 
@@ -17,21 +15,8 @@ root.render(
   <React.StrictMode>
     {communityboard}
     <App />
-    <App />
-    <App />
     <Member/>
-    <table>
-        <thead>
-            <tr>
-            <th scope="col">Language</th>
-            <th scope="col">Niveau</th>
-            </tr>
-        </thead>
-        <tbody>
-        <Language nom='Python' niveau='facile'/>
-        </tbody>
     
-    </table>
     
   </React.StrictMode>
 );
