@@ -4,6 +4,7 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 import Member from './Member';
+import Car from './Car'
 
 const communityboard = (<>
     <p className='titre'>Bienvenue dans Python Community, nous somme le {(new Date()).toISOString()} </p> 
@@ -16,7 +17,9 @@ root.render(
     {communityboard}
     <App />
     <Member/>
-    
+    <hr/>
+    <p>Test de voiture</p>
+    <Car/>
     
   </React.StrictMode>
 );
