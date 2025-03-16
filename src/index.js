@@ -4,7 +4,7 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
-const communityboard = <p>Bienvenue dans Python Community</p>
+const communityboard = <p>Bienvenue dans Python Community, nous somme le {(new Date()).toISOString()} </p>
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
