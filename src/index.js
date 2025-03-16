@@ -3,6 +3,8 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import Member from './Member';
+
 
 const communityboard = (<>
     <p className='titre'>Bienvenue dans Python Community, nous somme le {(new Date()).toISOString()} </p> 
