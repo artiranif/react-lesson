@@ -19,7 +19,7 @@ root.render(
     <Member/>
     <hr/>
     <p>Test de voiture</p>
-    <Car/>
+    <Car test='0'/>
     
   </React.StrictMode>
 );
